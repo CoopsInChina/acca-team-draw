@@ -7,7 +7,7 @@
 window.ACCA_DATA = {
 
   season:  "2026/27",
-  updated: "Week 15 · 2026-11-25",
+  updated: "Week 17 · 2026-12-10",
 
   highlight: "Is that the worst performance ever from Team infantino ? It might well be.",
 
@@ -394,6 +394,46 @@ window.ACCA_DATA = {
           { pick: "Hertha Berlin", odds: 1.39, result: "pending", league: "2. Bundesliga" },
           { pick: "PSV Eindhoven", odds: 1.23, result: "pending", league: "Eredivisie" },
           { pick: "AS Roma", odds: 1.2, result: "pending", league: "Serie A" },
+        ],
+      }
+    },
+    { week: 16, date: "2026-12-03", monkeyTeam: "sunshine",
+      expectedReturn: { sunshine: 0, infantino: 0 },
+      bets: {
+        roger: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        lincoln: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        lacey: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        tim: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        abby: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        garry: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        dewi: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        mikael: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        steve: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        niblett: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+      }
+    },
+    { week: 17, date: "2026-12-10", monkeyTeam: "infantino",
+      expectedReturn: { sunshine: 0, infantino: 0 },
+      bets: {
+        roger: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        lincoln: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        lacey: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        tim: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        abby: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        garry: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        dewi: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        mikael: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        steve: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+        niblett: { betOn: "", odds: 0, ballsOfSteel: false, result: "pending" },
+      },
+      monkey: {
+        expectedReturn: 7.43, seed: "25e2e53a", poolSize: 10,
+        picks: [
+          { pick: "VfB Stuttgart", odds: 1.37, result: "pending", league: "Bundesliga" },
+          { pick: "PSV Eindhoven", odds: 1.11, result: "pending", league: "Eredivisie" },
+          { pick: "Ajax", odds: 1.32, result: "pending", league: "Eredivisie" },
+          { pick: "Atlético Madrid", odds: 1.31, result: "pending", league: "La Liga" },
+          { pick: "Real Madrid", odds: 1.13, result: "pending", league: "La Liga" },
         ],
       }
     },
