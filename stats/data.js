@@ -7,7 +7,7 @@
 window.ACCA_DATA = {
 
   season:  "2026/27",
-  updated: "Week 19 · 2026-12-24",
+  updated: "Week 18 · 2026-12-18",
 
   highlight: "Admin finally pulled his finger out. \n\nChristmas is here! Merry christmas all. Wish everyone a great weekend. Except Manutud of course... come on forest !",
 
@@ -357,7 +357,7 @@ window.ACCA_DATA = {
         abby: { betOn: "Grimsby Town to beat Rotherham United", odds: 1.53, ballsOfSteel: false, result: "draw" },
         garry: { betOn: "Porto to beat Paredes", odds: 1.06, ballsOfSteel: false, result: "draw" },
         dewi: { betOn: "Arsenal to beat Newcastle", odds: 1.55, ballsOfSteel: false, result: "draw" },
-        mikael: { betOn: "Barcelona to beat Villarreal", odds: 1.18, ballsOfSteel: false, result: "draw" },
+        mikael: { betOn: "Barcelona to beat Villarreal", odds: 1.18, ballsOfSteel: false, result: "win" },
         steve: { betOn: "Reading to beat Bromley", odds: 1.38, ballsOfSteel: false, result: "loss" },
         niblett: { betOn: "West Ham to beat Preston North End", odds: 1.22, ballsOfSteel: false, result: "draw" },
       },
@@ -440,7 +440,7 @@ window.ACCA_DATA = {
     { week: 18, date: "2026-12-18", monkeyTeam: "sunshine",
       expectedReturn: { sunshine: 41.74, infantino: 128.17 },
       bets: {
-        roger: { betOn: "Brighton to beat Ipswich", odds: 1.3, ballsOfSteel: false, result: "win" },
+        roger: { betOn: "Brighton to beat Ipswich", odds: 1.3, ballsOfSteel: true, result: "win" },
         lincoln: { betOn: "Inter Milan to beat Lecce", odds: 1.25, ballsOfSteel: false, result: "win" },
         lacey: { betOn: "Bayern Munich to beat Werder Bremen", odds: 1.33, ballsOfSteel: false, result: "win" },
         tim: { betOn: "Barcelona to beat Real Sociedad", odds: 1.13, ballsOfSteel: false, result: "win" },
